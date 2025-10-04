@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ISS 25th Anniversary App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌌 ISS 25th Anniversary App</h1>
+
+        <!-- Navigation Tabs -->
+        <div class="tabs">
+            <button class="tab-btn" onclick="showTab('tracker')">Tracker</button>
+            <button class="tab-btn" onclick="showTab('history')">History</button>
+            <button class="tab-btn" onclick="showTab('quiz')">Quiz</button>
+            <button class="tab-btn" onclick="showTab('tour')">Virtual Tour</button>
+        </div>
+
+        <!-- Tracker Section -->
+        <div id="tracker" class="tab-content">
+            <h2>Current ISS Position</h2>
+            <p id="latitude">Latitude: Loading...</p>
+            <p id="longitude">Longitude: Loading...</p>
+            <button id="refresh">Refresh Position</button>
+        </div>
+
+        <!-- History Section -->
+        <div id="history" class="tab-content" style="display:none;">
+            <h2>ISS History</h2>
+            <ul>
+                <li>1998: First module launched</li>
+                <li>2000: First crew arrived</li>
+                <li>2011: Continuous international research</li>
+                <li>2025: 25th Anniversary of ISS</li>
+            </ul>
+        </div>
+
+        <!-- Quiz Section -->
+        <div id="quiz" class="tab-content" style="display:none;">
+            <h2>ISS Quiz</h2>
+            <p>Q: How many astronauts can the ISS hold at a time?</p>
+            <button onclick="checkAnswer(this, 'correct')">6</button>
+            <button onclick="checkAnswer(this, 'wrong')">10</button>
+            <button onclick="checkAnswer(this, 'wrong')">3</button>
+            <p id="quiz-result"></p>
+        </div>
+
+        <!-- Virtual Tour Section -->
+        <div id="tour" class="tab-content" style="display:none;">
+            <h2>Virtual Tour of ISS</h2>
+            <iframe width="100%" height="315" 
+                src="https://www.youtube.com/embed/WH6v5GzNSr0" 
+                title="ISS Virtual Tour" frameborder="0" allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
